@@ -1,13 +1,10 @@
 <!-- =========================================================
-     SWAYAM MALUSARE | GITHUB PROFILE README
-     Design: Minimal • Professional • Midnight Blue
+     SWAYAM MALUSARE | JAVA-CENTRIC GITHUB PROFILE
      ========================================================= -->
 
 <div align="center">
 
-<!-- HEADER -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B1220,50:123B55,100:087E8B&text=SWAYAM%20MALUSARE&fontColor=FFFFFF&fontSize=43&fontAlignY=40&desc=JAVA%20BACKEND%20DEVELOPER&descSize=17&descAlignY=62&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:07111F,45:123B55,100:087E8B&text=SWAYAM%20MALUSARE&fontColor=FFFFFF&fontSize=43&fontAlignY=40&desc=JAVA%20BACKEND%20DEVELOPER&descSize=18&descAlignY=62&animation=fadeIn"/>
 
 <br/>
 
@@ -23,11 +20,11 @@
 
 <br/><br/>
 
-**Building scalable applications. Engineering reliable backend systems.**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1800&color=38BDF8&center=true&vCenter=true&width=650&height=35&lines=Java+Backend+Developer;Spring+Boot+%7C+Hibernate+%7C+JPA;Building+Scalable+REST+APIs;Passionate+About+Backend+Engineering"/>
 
 <br/>
 
-<sub>📍 Pune, India &nbsp; • &nbsp; B.E. Information Technology Graduate, 2026</sub>
+<sub>📍 Pune, India · B.E. Information Technology Graduate, 2026</sub>
 
 </div>
 
@@ -35,18 +32,19 @@
 
 ## `01` — About Me
 
-<img align="right" width="145" src="https://skillicons.dev/icons?i=java,spring,hibernate&theme=dark" />
+<img align="right" width="140" src="https://skillicons.dev/icons?i=java,spring,hibernate&theme=dark"/>
 
 Hello! I'm **Swayam Malusare**, an Information Technology graduate from Savitribai Phule Pune University, focused on Java Backend Development.
 
-I enjoy developing backend applications, designing REST APIs, working with databases, and exploring modern software architecture.
+My primary interest is building reliable backend applications using Java and the Spring ecosystem.
 
-- 💻 Primary Focus: Java Backend Development
-- ☕ Java, Spring Boot, Spring MVC
-- 🗄️ MySQL, PostgreSQL, MongoDB
-- 🔌 REST APIs, Hibernate/JPA
+- ☕ Java Backend Development
+- 🚀 Spring Boot & Spring MVC
+- 🔗 REST API Development
+- 🗄️ Hibernate, JPA & SQL
+- 🐬 MySQL & PostgreSQL
 - 🧠 Exploring AI/ML and Generative AI
-- 🌱 Improving DSA and problem-solving skills
+- 📚 Improving DSA and problem-solving skills
 
 <br clear="right"/>
 
@@ -54,19 +52,25 @@ I enjoy developing backend applications, designing REST APIs, working with datab
 
 ## `02` — Technical Expertise
 
-### Backend Engineering
+### ☕ Primary Stack — Java Backend Engineering
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven&theme=dark"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/JAVA-Primary%20Language-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/SPRING%20BOOT-Backend%20Framework-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+
+<br/><br/>
+
 <img src="https://img.shields.io/badge/Spring%20MVC-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
 <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST%20API-087E8B?style=flat-square"/>
+<img src="https://img.shields.io/badge/JPA-007396?style=flat-square"/>
+<img src="https://img.shields.io/badge/JDBC-ED8B00?style=flat-square"/>
+<img src="https://img.shields.io/badge/REST%20APIs-087E8B?style=flat-square"/>
+<img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white"/>
 
 </div>
 
@@ -86,7 +90,7 @@ I enjoy developing backend applications, designing REST APIs, working with datab
 
 </div>
 
-### Frontend Development
+### Frontend Technologies
 
 <div align="center">
 
@@ -109,7 +113,7 @@ I enjoy developing backend applications, designing REST APIs, working with datab
 
 </div>
 
-### Developer Tools & Platforms
+### Developer Tools
 
 <div align="center">
 
@@ -120,18 +124,16 @@ I enjoy developing backend applications, designing REST APIs, working with datab
 <details>
 <summary><b>Explore Additional Technologies</b></summary>
 
-<br/>
-
 | Category | Technologies |
 |---|---|
-| Java Ecosystem | JDBC, JSP, Servlets, Spring MVC |
-| Databases | Oracle, SQL Server |
-| Backend | Django, FastAPI |
+| Java Ecosystem | Core Java, JDBC, JSP, Servlets, Spring MVC |
+| Backend | Spring Boot, Django, FastAPI |
+| Databases | MySQL, PostgreSQL, MongoDB, Oracle |
+| Frontend | HTML, CSS, JavaScript, React |
 | Machine Learning | TensorFlow, Keras, OpenCV, Scikit-learn |
 | Data Analysis | NumPy, Pandas, Matplotlib, Plotly |
 | Cloud & Deployment | Google Cloud, Render, Vercel |
-| Build Tools | Maven, npm |
-| IDEs | IntelliJ IDEA, Eclipse, VS Code |
+| Tools | Maven, Git, GitHub, IntelliJ IDEA |
 
 </details>
 
@@ -141,44 +143,38 @@ I enjoy developing backend applications, designing REST APIs, working with datab
 
 <div align="center">
 
-### Profile Overview
+### GitHub Profile Overview
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Swayammalusare0311&theme=github_dark" alt="GitHub Profile Contribution Overview"/>
-
-<br/><br/>
-
-### Repository Statistics
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Swayammalusare0311&theme=github_dark" alt="GitHub Statistics"/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Swayammalusare0311&theme=github_dark" alt="Repository Languages"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Swayammalusare0311&theme=github_dark"/>
 
 <br/><br/>
 
-### Most Used Languages
+### Contribution & Repository Statistics
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Swayammalusare0311&theme=github_dark" alt="Most Commit Languages"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Swayammalusare0311&theme=github_dark"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Swayammalusare0311&theme=github_dark&utcOffset=5.5"/>
+
+<br/><br/>
+
+### Development Activity
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Swayammalusare0311&bg_color=0D1117&color=38BDF8&line=0891B2&point=67E8F9&area=true&area_color=164E63&hide_border=true&custom_title=My%20Development%20Journey"/>
 
 </div>
 
 ---
 
-## `04` — Development Activity
+## `04` — Explore My GitHub
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Swayammalusare0311&bg_color=0D1117&color=38BDF8&line=0891B2&point=67E8F9&area=true&area_color=164E63&hide_border=true&custom_title=My%20Development%20Journey" alt="GitHub Development Activity"/>
-
-<br/><br/>
-
 <a href="https://github.com/Swayammalusare0311?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-087E8B?style=for-the-badge&logo=github&logoColor=white" height="42"/>
+<img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-087E8B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-&nbsp;
-
 <a href="https://github.com/Swayammalusare0311">
-<img src="https://img.shields.io/badge/VISIT%20MY%20PROFILE-164E63?style=for-the-badge&logo=github&logoColor=white" height="42"/>
+<img src="https://img.shields.io/badge/VISIT%20MY%20PROFILE-164E63?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -189,9 +185,9 @@ I enjoy developing backend applications, designing REST APIs, working with datab
 
 <div align="center">
 
-I'm always interested in software engineering, backend development, learning new technologies, and building practical applications.
+Interested in backend engineering, Java development, and building practical software applications.
 
-<br/>
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/swayammalusare/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -209,6 +205,6 @@ I'm always interested in software engineering, backend development, learning new
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0B1220,50:123B55,100:087E8B"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07111F,45:123B55,100:087E8B"/>
 
 </div>
