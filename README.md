@@ -1,64 +1,56 @@
 <!-- =========================================================
      SWAYAM MALUSARE | GITHUB PROFILE README
-     Design: Modern • Minimal • Developer-focused
-     Theme: Midnight Blue • Cyan • Soft Gradients
+     Design: Minimal • Professional • Midnight Blue
      ========================================================= -->
 
 <div align="center">
 
-<!-- SUBTLE ANIMATED HEADER -->
+<!-- HEADER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0B1220,50:123B55,100:087E8B&text=SWAYAM%20MALUSARE&fontColor=FFFFFF&fontSize=43&fontAlignY=40&desc=JAVA%20BACKEND%20DEVELOPER&descSize=17&descAlignY=62&animation=fadeIn&fontAlign=50" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B1220,50:123B55,100:087E8B&text=SWAYAM%20MALUSARE&fontColor=FFFFFF&fontSize=43&fontAlignY=40&desc=JAVA%20BACKEND%20DEVELOPER&descSize=17&descAlignY=62&animation=fadeIn" />
 
 <br/>
 
 <a href="https://github.com/Swayammalusare0311">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/swayammalusare/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:swayammalusare0311@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/swayammalusare">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1800&color=38BDF8&center=true&vCenter=true&width=650&height=35&lines=Building+Scalable+Backend+Applications;Java+%7C+Spring+Boot+%7C+Hibernate;Turning+Ideas+Into+Working+Software" />
+**Building scalable applications. Engineering reliable backend systems.**
 
 <br/>
 
-<sub>📍 Pune, India &nbsp; • &nbsp; Information Technology Graduate, 2026</sub>
+<sub>📍 Pune, India &nbsp; • &nbsp; B.E. Information Technology Graduate, 2026</sub>
 
 </div>
 
 ---
 
-<!-- ABOUT -->
-
 ## `01` — About Me
 
-<img align="right" width="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swayammalusare0311&layout=donut&theme=transparent&hide_border=true&hide_title=true" />
+<img align="right" width="145" src="https://skillicons.dev/icons?i=java,spring,hibernate&theme=dark" />
 
-I'm **Swayam Malusare**, an Information Technology graduate from Savitribai Phule Pune University, passionate about backend engineering and software development.
+Hello! I'm **Swayam Malusare**, an Information Technology graduate from Savitribai Phule Pune University, focused on Java Backend Development.
 
-My primary focus is building reliable applications using Java and the Spring ecosystem. I enjoy designing REST APIs, working with databases, understanding application architecture, and solving programming problems.
+I enjoy developing backend applications, designing REST APIs, working with databases, and exploring modern software architecture.
 
-- 💻 Java Backend Development
-- ☕ Spring Boot, Spring MVC, Hibernate/JPA
-- 🗄️ SQL, MySQL, PostgreSQL, MongoDB
-- 🔌 REST API Development
+- 💻 Primary Focus: Java Backend Development
+- ☕ Java, Spring Boot, Spring MVC
+- 🗄️ MySQL, PostgreSQL, MongoDB
+- 🔌 REST APIs, Hibernate/JPA
 - 🧠 Exploring AI/ML and Generative AI
-- 🌱 Continuously improving DSA and software engineering fundamentals
+- 🌱 Improving DSA and problem-solving skills
 
 <br clear="right"/>
 
 ---
-
-<!-- TECHNICAL EXPERTISE -->
 
 ## `02` — Technical Expertise
 
@@ -70,10 +62,11 @@ My primary focus is building reliable applications using Java and the Spring eco
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Core%20Java-Advanced%20Learning-ED8B00?style=flat-square" />
-<img src="https://img.shields.io/badge/Spring%20Boot-Backend%20Development-6DB33F?style=flat-square" />
-<img src="https://img.shields.io/badge/Hibernate-JPA-59666C?style=flat-square" />
-<img src="https://img.shields.io/badge/REST%20APIs-Development-087E8B?style=flat-square" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20MVC-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST%20API-087E8B?style=flat-square"/>
 
 </div>
 
@@ -81,7 +74,7 @@ My primary focus is building reliable applications using Java and the Spring eco
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,cpp,c,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,python,cpp,c,js&theme=dark"/>
 
 </div>
 
@@ -89,30 +82,30 @@ My primary focus is building reliable applications using Java and the Spring eco
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase&theme=dark"/>
 
 </div>
 
-### Frontend Technologies
+### Frontend Development
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite&theme=dark"/>
 
 </div>
 
-### AI / Machine Learning
+### AI & Machine Learning
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow,opencv&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,tensorflow,opencv&theme=dark"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
 
 </div>
 
@@ -120,164 +113,102 @@ My primary focus is building reliable applications using Java and the Spring eco
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,docker,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,docker,linux&theme=dark"/>
 
 </div>
 
 <details>
-<summary><b>View additional technologies and tools</b></summary>
+<summary><b>Explore Additional Technologies</b></summary>
 
 <br/>
 
 | Category | Technologies |
 |---|---|
-| Java Ecosystem | JSP, Servlets, JDBC, Spring MVC |
+| Java Ecosystem | JDBC, JSP, Servlets, Spring MVC |
 | Databases | Oracle, SQL Server |
 | Backend | Django, FastAPI |
-| AI/ML | TensorFlow, Keras, OpenCV, Scikit-learn |
+| Machine Learning | TensorFlow, Keras, OpenCV, Scikit-learn |
 | Data Analysis | NumPy, Pandas, Matplotlib, Plotly |
 | Cloud & Deployment | Google Cloud, Render, Vercel |
 | Build Tools | Maven, npm |
-| Development | Git, GitHub, IntelliJ IDEA, VS Code |
+| IDEs | IntelliJ IDEA, Eclipse, VS Code |
 
 </details>
 
 ---
 
-<!-- PROJECTS -->
-
-## `03` — Featured Engineering Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🩺 MediCoreRx</h3>
-
-**Full-Stack Doctor Portal & ePrescription Platform**
-
-A digital healthcare application designed to streamline doctor workflows and prescription management.
-
-**Core Features**
-- Digital prescription management
-- AI-powered clinical assistant
-- Medicine autocomplete
-- Doctor dashboard
-- REST API integration
-
-**Technology Stack**
-
-<img src="https://skillicons.dev/icons?i=java,spring,react,postgres&theme=dark" />
-
-<br/>
-
-<sub>Google Gemini API · RxNorm API · Meilisearch</sub>
-
-<br/><br/>
-
-<a href="https://github.com/Swayammalusare0311">
-  <img src="https://img.shields.io/badge/Explore%20My%20Repositories-087E8B?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>🧠 Predictive Multi-Disease Analysis</h3>
-
-**Machine Learning-Based Healthcare System**
-
-An academic project exploring predictive disease analysis and brain-stroke classification using machine learning.
-
-**Core Features**
-- Multi-disease prediction
-- Brain MRI classification
-- Doctor-patient dashboard
-- Explainable AI concepts
-- Image processing pipeline
-
-**Technology Stack**
-
-<img src="https://skillicons.dev/icons?i=python,django,tensorflow,opencv&theme=dark" />
-
-<br/>
-
-<sub>Scikit-learn · Keras · SHAP · PostgreSQL</sub>
-
-<br/><br/>
-
-<a href="https://github.com/Swayammalusare0311">
-  <img src="https://img.shields.io/badge/Explore%20My%20Repositories-087E8B?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- GITHUB ANALYTICS -->
-
-## `04` — GitHub Analytics
+## `03` — GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Swayammalusare0311&show_icons=true&hide_border=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8&rank_icon=github&include_all_commits=true" />
+### Profile Overview
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swayammalusare0311&layout=compact&hide_border=true&theme=transparent&title_color=38BDF8&text_color=94A3B8" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Swayammalusare0311&theme=github_dark" alt="GitHub Profile Contribution Overview"/>
 
 <br/><br/>
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Swayammalusare0311&bg_color=00000000&color=38BDF8&line=0891B2&point=67E8F9&area=true&area_color=164E63&hide_border=true&custom_title=Contribution%20Activity" />
+### Repository Statistics
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Swayammalusare0311&theme=github_dark" alt="GitHub Statistics"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Swayammalusare0311&theme=github_dark" alt="Repository Languages"/>
+
+<br/><br/>
+
+### Most Used Languages
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Swayammalusare0311&theme=github_dark" alt="Most Commit Languages"/>
 
 </div>
 
 ---
 
-<!-- PROFILE ACTIVITY -->
-
-## `05` — Development Activity
+## `04` — Development Activity
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Swayammalusare0311&label=PROFILE%20VIEWS&color=0891B2&style=flat-square" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Swayammalusare0311&bg_color=0D1117&color=38BDF8&line=0891B2&point=67E8F9&area=true&area_color=164E63&hide_border=true&custom_title=My%20Development%20Journey" alt="GitHub Development Activity"/>
 
 <br/><br/>
 
 <a href="https://github.com/Swayammalusare0311?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore%20Repositories-View%20Projects-0F766E?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-087E8B?style=for-the-badge&logo=github&logoColor=white" height="42"/>
+</a>
+
+&nbsp;
+
+<a href="https://github.com/Swayammalusare0311">
+<img src="https://img.shields.io/badge/VISIT%20MY%20PROFILE-164E63?style=for-the-badge&logo=github&logoColor=white" height="42"/>
 </a>
 
 </div>
 
 ---
 
-<!-- CONTACT -->
-
-## `06` — Let's Connect
+## `05` — Let's Connect
 
 <div align="center">
 
-I'm interested in software engineering, backend development, and opportunities to build practical applications.
+I'm always interested in software engineering, backend development, learning new technologies, and building practical applications.
 
 <br/>
 
-<a href="mailto:swayammalusare0311@gmail.com">
-  <img src="https://img.shields.io/badge/Let's%20Talk-Email%20Me-087E8B?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="https://www.linkedin.com/in/swayammalusare/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/swayammalusare/">
-  <img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="mailto:swayammalusare0311@gmail.com">
+<img src="https://img.shields.io/badge/Email-Get%20In%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### `Code. Build. Learn. Repeat.`
+### `CODE. BUILD. LEARN. REPEAT.`
 
 <sub>Thanks for visiting my GitHub profile.</sub>
 
-<br/>
+<br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0B1220,50:123B55,100:087E8B" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0B1220,50:123B55,100:087E8B"/>
 
 </div>
